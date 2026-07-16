@@ -1,0 +1,27 @@
+{
+  "name": "product-launch-os",
+  "version": "0.2.0",
+  "description": "Reusable workflows for taking a software product from idea through development, launch, sales, SEO, and growth.",
+  "author": {
+    "name": "VRymarovich",
+    "url": "https://github.com/VRymarovich"
+  },
+  "homepage": "https://github.com/VRymarovich/product-launch-os",
+  "repository": "https://github.com/VRymarovich/product-launch-os",
+  "license": "MIT",
+  "keywords": ["product", "launch", "chrome-extension", "seo", "content", "growth"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Product Launch OS",
+    "shortDescription": "Run the full lifecycle of a software product.",
+    "longDescription": "Coordinate product discovery, Chrome extension development, brand, Chrome Web Store releases, SEO, content, launch, sales materials, and growth experiments through reusable workflows.",
+    "developerName": "VRymarovich",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Assess this product and recommend the next workflow.",
+      "Initialize a durable product context for this repo.",
+      "Prepare this Chrome extension for launch."
+    ]
+  }
+}

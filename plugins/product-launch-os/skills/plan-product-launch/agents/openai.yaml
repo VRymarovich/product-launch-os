@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Product Launch"
+  short_description: "Coordinate launch channels, assets, and timing"
+  default_prompt: "Use $plan-product-launch to create a staged launch plan with owners, assets, and success metrics."

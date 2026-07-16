@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Growth"
+  short_description: "Measure funnel health and choose experiments"
+  default_prompt: "Use $analyze-growth to assess the funnel and prioritize the next growth experiments."

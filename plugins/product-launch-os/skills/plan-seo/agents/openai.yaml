@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan SEO"
+  short_description: "Design evidence-led organic search strategy"
+  default_prompt: "Use $plan-seo to audit the current search footprint and create a prioritized SEO strategy."

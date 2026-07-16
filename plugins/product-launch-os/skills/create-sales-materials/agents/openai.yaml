@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Sales Materials"
+  short_description: "Create conversion-ready product messaging"
+  default_prompt: "Use $create-sales-materials to create sales copy and enablement assets from the product context."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Product Idea"
+  short_description: "Test demand, audience, risks, and evidence"
+  default_prompt: "Use $validate-product-idea to evaluate this idea and design the cheapest useful validation."

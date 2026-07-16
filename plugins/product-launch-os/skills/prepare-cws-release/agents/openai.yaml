@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare CWS Release"
+  short_description: "Prepare a Chrome Web Store release package"
+  default_prompt: "Use $prepare-cws-release to audit release readiness and prepare the Chrome Web Store package."

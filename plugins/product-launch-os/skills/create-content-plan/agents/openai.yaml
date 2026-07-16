@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Content Plan"
+  short_description: "Turn strategy into a publishable content system"
+  default_prompt: "Use $create-content-plan to build a prioritized editorial calendar tied to product goals."

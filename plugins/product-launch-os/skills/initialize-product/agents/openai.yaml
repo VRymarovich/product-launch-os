@@ -1,0 +1,4 @@
+interface:
+  display_name: "Initialize Product"
+  short_description: "Create a durable product context workspace"
+  default_prompt: "Use $initialize-product to create or refresh the product context for this repository."

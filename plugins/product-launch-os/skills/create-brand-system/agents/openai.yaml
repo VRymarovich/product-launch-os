@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Brand System"
+  short_description: "Define reusable positioning and visual direction"
+  default_prompt: "Use $create-brand-system to create a coherent brand brief and visual direction for this product."

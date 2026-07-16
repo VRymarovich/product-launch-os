@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Chrome Extension"
+  short_description: "Build and review Chrome extension product work"
+  default_prompt: "Use $build-chrome-extension to implement this extension feature safely and verify the build."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Product Lifecycle"
+  short_description: "Choose and coordinate the next product workflow"
+  default_prompt: "Use $manage-product-lifecycle to assess this product and choose the next highest-value workflow."
